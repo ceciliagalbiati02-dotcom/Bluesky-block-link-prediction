@@ -1,0 +1,26 @@
+# Versions recovered from two separate Colab sessions on which the analysis
+# was run: (1) the LightGBM / GNN / model-screening notebook (Setting A),
+# and (2) the user-level fingerprint notebook (fingerprint_user_temp_w7),
+# which uses python-igraph and emoji. Both sessions reflect the environment
+# as re-run recently, not necessarily byte-identical to the runtime used
+# when the original experiments were first executed months earlier.
+#
+# torch was installed as CPU-only via PyTorch's dedicated wheel index in the
+# original Colab environment (not via a plain `pip install torch`).
+
+duckdb==1.3.2
+lightgbm==4.6.0
+matplotlib==3.10.0
+pandas==2.2.2
+pyarrow==18.1.0
+scikit-learn==1.6.1
+scipy==1.16.3
+seaborn==0.13.2
+shap==0.52.0
+torch==2.11.0
+numpy==2.0.2
+tqdm==4.67.3
+joblib==1.5.3
+ipython==7.34.0
+python-igraph==1.0.0
+emoji==2.15.0
