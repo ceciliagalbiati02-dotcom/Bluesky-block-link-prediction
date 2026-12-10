@@ -2,7 +2,7 @@
 
 This repository accompanies the paper:
 
-> Cecilia Galbiati, Carlo Bono, Carlo Piccardi, and Francesco Pierri. 2027. “Who’s Blocking Whom? Candidate Generation and Block Prediction on Bluesky.” AAAI Conference on Artificial Intelligence (AAAI 2027), Artificial Intelligence for Social Impact Track.
+> Cecilia Galbiati, Carlo Bono, Carlo Piccardi, and Francesco Pierri. 2027. “Who’s Blocking Whom? Candidate Generation and Block Prediction on Bluesky.” AAAI Conference on Artificial Intelligence (AAAI 2027), Artificial Intelligence for Social Impact Track. Preprint: https://arxiv.org/abs/2609.04923
 
 It contains the analysis, feature-engineering, and modeling notebooks used to produce the paper’s tables and figures.
 
