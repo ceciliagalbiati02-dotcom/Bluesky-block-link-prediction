@@ -1,8 +1,10 @@
 # Code and analysis notebooks — Directed Block Prediction on Bluesky
 
-This repository accompanies the paper *"Who’s Blocking Whom? Candidate Generation and Block Prediction on Bluesky"* (AAAI 2027). It contains
-the analysis, feature-engineering, and modeling notebooks used to produce the
-paper's tables and figures.
+This repository accompanies the paper:
+
+> Cecilia Galbiati, Carlo Bono, Carlo Piccardi, and Francesco Pierri. 2027. “Who’s Blocking Whom? Candidate Generation and Block Prediction on Bluesky.” AAAI Conference on Artificial Intelligence (AAAI 2027), Artificial Intelligence for Social Impact Track.
+
+It contains the analysis, feature-engineering, and modeling notebooks used to produce the paper’s tables and figures.
 
 **Raw and processed data are not included in this repository.** The exact historical
 block and interaction snapshot used in the experiments is not publicly redistributed
