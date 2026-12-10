@@ -1,6 +1,6 @@
 # Code and analysis notebooks — Directed Block Prediction on Bluesky
 
-This repository accompanies the anonymous submission *"Candidate Coverage and Ranking in Directed Block Prediction on Bluesky"*. It contains
+This repository accompanies the paper *"Who’s Blocking Whom? Candidate Generation and Block Prediction on Bluesky"* (AAAI 2027). It contains
 the analysis, feature-engineering, and modeling notebooks used to produce the
 paper's tables and figures.
 
@@ -152,8 +152,5 @@ not as hardware-normalized benchmarks.
 
 ## Code availability and license
 
-The repository contains the preprocessing, candidate-generation, feature-construction,
-modeling, evaluation, bootstrap, ablation, structural-audit, and figure-generation code
-used for the submission. The code is distributed under the **MIT License** (see
-`LICENSE`) and is intended to be made publicly available with the paper.
+The repository contains the preprocessing, candidate-generation, feature-construction, modeling, evaluation, bootstrap, ablation, structural-audit, and figure-generation code used for the AAAI 2027 paper. The code is publicly available and distributed under the **MIT License** (see `LICENSE`).
 
